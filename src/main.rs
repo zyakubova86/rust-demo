@@ -2,7 +2,7 @@ use rand::prelude::*;
 use std::io;
 
 fn main() {
-    println!("Guess the number!!!");
+    println!("Guess the number");
     let secret_number = rand::rng().random_range(1..=100);
     println!("The secret number is: {secret_number}");
     println!("Please input your guess.");
@@ -13,5 +13,5 @@ fn main() {
         .read_line(&mut guess)
         .expect("Failed to read line!");
     println!("You guessed: {guess}");
-    println!("feature-rust line");
+    println!("feature-rust line new");
 }
